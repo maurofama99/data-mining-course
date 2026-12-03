@@ -11,7 +11,7 @@ The official repository of the Data Mining course held at INSA Lyon for the IST 
 | Classification        | 24/11/2026 16h00  | TD  | [Slides](slides/classification.pdf) |
 | Classification        | 26/11/2026 10h00  | TP  | [Notebook](exercises/classification.ipynb) [Solution](exercises/solutions/classification.ipynb) |
 | Clustering            | 01/12/2026 16h00  | TD  | [Slides](slides/clustering.pdf) |
-| Clustering            | 03/12/2026 10h00  | TP  | [Notebook](exercises/clustering.ipynb) [Solution](exercises/solutions/clustering.ipynb) |
+| Clustering            | 03/12/2026 10h00  | TP  | [Notebook](exercises/clustering.ipynb) |
 | Everything            | 08/12/2026 08h30  | Tutoring | [Exercises](exercises_guideline.pdf) |
 | Everything            | 10/12/2026 10h00  | Exam | TBD |
 
